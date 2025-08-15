@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tina Hu's Art Gallery</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo" onclick="showSection('works')">Tina Hu</div>
+            <ul class="nav-links">
+                <li><a onclick="showSection('works')" id="nav-works">Works</a></li>
+                <li><a onclick="showSection('collections')" id="nav-collections">Collections</a></li>
+                <li><a onclick="showSection('about')" id="nav-about">About</a></li>
+            </ul>
+            <div class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+        <div class="mobile-nav-overlay" id="mobileNavOverlay">
+            <ul class="mobile-nav-links">
+                <li><a onclick="showSection('works'); closeMobileMenu()">Works</a></li>
+                <li><a onclick="showSection('collections'); closeMobileMenu()">Collections</a></li>
+                <li><a onclick="showSection('about'); closeMobileMenu()">About</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- Works Section -->
+        <div id="works" class="section active">
+            <!-- Gallery View -->
+            <div id="gallery" class="gallery-container">
+                <div class="gallery-grid" id="galleryGrid">
+                    <!-- Artwork cards will be dynamically inserted here -->
+                </div>
+            </div>
+
+            <!-- Artwork Detail View -->
+            <div id="artworkDetail" class="artwork-detail">
+                <div class="detail-container">
+                    <div class="detail-image-container">
+                        <img id="detailImage" class="detail-image" src="" alt="">
+                    </div>
+                    <div class="detail-info">
+                        <button class="back-button" onclick="showGallery()">← Back to Gallery</button>
+                        <h1 id="detailTitle" class="detail-title"></h1>
+                        <p id="detailYear" class="detail-year"></p>
+                        <div class="detail-specs">
+                            <p id="detailMedium" class="detail-spec"></p>
+                            <p id="detailDimensions" class="detail-spec"></p>
+                            <p id="detailPrice" class="detail-spec"></p>
+                        </div>
+                        <p id="detailDescription" class="detail-description"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- About Section -->
+        <div id="about" class="section">
+            <div class="about-container">
+                <div class="about-grid">
+                    <div>
+                        <img src="assets/images/about/artistphoto.JPG" alt="Artist Portrait" class="about-image">
+                    </div>
+                    <div class="about-content">
+                        <h1>About Me</h1>
+                        <p>Painting and art has been my passion since childhood. I have been working in the arts for over 20 years, specializing in graphic design and working as a director at CCTV. </p>
+                        
+                        <p>I hold a Master's degree in Mass Communication from Nanyang Technological University. </p>
+                        
+                        
+                        
+                    </div>
+                </div>
+                
+                <div class="about-contact">
+                    <div class="contact-section">
+                        <h2>Contact</h2>
+                        <div class="contact-info-single">
+                            <p>Email: <a href="mailto:studio@artistname.com">studio@artistname.com</a><br>
+                            </p>
+                        </div>
+                        <p class="contact-note">For inquiries about available works, commissions, or exhibitions, please don't hesitate to reach out.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Collections Section -->
+        <div id="collections" class="section">
+            <div class="collections-container">
+                <div class="collections-header">
+                    <h1>Collections</h1>
+                    <p>Curated series exploring different themes and techniques</p>
+                </div>
+                <div class="collections-grid">
+                    <div class="collection-item">
+                        <img src="assets/images/artworks/painting6.jpg" alt="Flowers" class="collection-image">
+                        <h3 class="collection-title">Flowers</h3>
+                        <p class="collection-year">2024 - Ongoing</p>
+                        <p class="collection-description">This exhibition of floral paintings directly compares the transparent, layered washes of watercolor with the opaque, textured application of oil paint.</p>
+                    </div>
+                    <div class="collection-item">
+                        <img src="assets/images/collections/oceanboat.jpg" alt="Scenery" class="collection-image">
+                        <h3 class="collection-title">Scenery</h3>
+                        <p class="collection-year">2024- Ongoing</p>
+                        <p class="collection-description">This collection of landscape paintings investigates how changing light, weather, and atmosphere are captured to define the character of a natural scene.</p>
+                    </div>
+                    <div class="collection-item">
+                        <img src="assets/images/collections/vangogh.jpg" alt="Animal" class="collection-image">
+                        <h3 class="collection-title">Animal</h3>
+                        <p class="collection-year">2024 - Ongoing</p>
+                        <p class="collection-description">A series of animal paintings that transforms familiar creatures into symbols of emotion, myth, and memory.</p>
+                    </div>
+                    <div class="collection-item">
+                        <img src="assets/images/collections/davinki.jpg" alt="Food" class="collection-image">
+                        <h3 class="collection-title">Food</h3>
+                        <p class="collection-year">2024 - Ongoing</p>
+                        <p class="collection-description">A vibrant series of paintings that celebrates food and drink as sensual, cultural, and emotional experiences.</p>
+                    </div>
+                    <div class="collection-item">
+                        <img src="assets/images/collections/davinki.jpg" alt="Women's Heritage" class="collection-image">
+                        <h3 class="collection-title">Women's Heritage</h3>
+                        <p class="collection-year">2024 - Ongoing</p>
+                        <p class="collection-description">A powerful collection of paintings honoring women’s heritage through symbols of strength, resilience, and cultural legacy.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Collection Detail View -->
+            <div id="collectionDetail" class="collection-detail">
+                <div class="collection-detail-container">
+                    <button class="back-button" onclick="showCollections()">← Back to Collections</button>
+                    
+                    <div class="collection-hero">
+                        <div>
+                            <img id="collectionDetailImage" class="collection-hero-image" src="" alt="">
+                        </div>
+                        <div class="collection-hero-info">
+                            <h1 id="collectionDetailTitle"></h1>
+                            <p id="collectionDetailYear" class="collection-year"></p>
+                            <p id="collectionDetailLongDescription" class="collection-long-description"></p>
+                        </div>
+                    </div>
+
+                    <div class="collection-artworks">
+                        <h2>Artworks in this Collection</h2>
+                        <div id="collectionArtworksGrid" class="collection-artworks-grid">
+                            <!-- Collection artworks will be dynamically inserted here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>© 2025 Tina Hu. All rights reserved.</p>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

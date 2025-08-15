@@ -1,0 +1,6 @@
+Place your artwork images here.
+
+Recommended naming convention:
+- artwork-title-year.jpg (e.g., ethereal-landscape-i-2024.jpg)
+- Use lowercase and hyphens instead of spaces
+- Keep filenames descriptive but concise

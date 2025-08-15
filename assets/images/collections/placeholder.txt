@@ -1,0 +1,4 @@
+Place your collection header images here.
+
+These are the main images representing each collection/series.
+Recommended size: 600x400px or similar 3:2 ratio
